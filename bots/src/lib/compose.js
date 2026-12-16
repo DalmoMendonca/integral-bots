@@ -531,7 +531,7 @@ async function deepContentAnalysis(originalPostUri, linkedArticles = []) {
 
   try {
     const resp = await templeModelControl.client("bots/src/lib/compose/responses", client.responses).create({
-      model: "gpt-4o-mini",
+      model: "gpt-6-luna",
       input: input
     });
 
@@ -605,7 +605,7 @@ async function generatePersonaInsights(personaKey, contentAnalysis) {
 
   try {
     const resp = await templeModelControl.client("bots/src/lib/compose/responses", client.responses).create({
-      model: "gpt-4o-mini",
+      model: "gpt-6-luna",
       input: input
     });
 
@@ -674,7 +674,7 @@ async function identifyControversyOpportunities(contentAnalysis, personaInsights
 
   try {
     const resp = await templeModelControl.client("bots/src/lib/compose/responses", client.responses).create({
-      model: "gpt-4o-mini",
+      model: "gpt-6-luna",
       input: input
     });
 
@@ -758,7 +758,7 @@ async function determineConversationStrategyWithAI({
 
   try {
     const resp = await templeModelControl.client("bots/src/lib/compose/responses", client.responses).create({
-      model: "gpt-4o-mini",
+      model: "gpt-6-luna",
       input: input
     });
 
@@ -821,7 +821,7 @@ async function selectBotToLoopInWithAI({
 
   try {
     const resp = await templeModelControl.client("bots/src/lib/compose/responses", client.responses).create({
-      model: "gpt-4o-mini",
+      model: "gpt-6-luna",
       input: input
     });
 
@@ -894,7 +894,7 @@ async function generateViralResponse(personaKey, contentAnalysis, personaInsight
 
   try {
     const resp = await templeModelControl.client("bots/src/lib/compose/responses", client.responses).create({
-      model: "gpt-4o-mini",
+      model: "gpt-6-luna",
       input: input
     });
 
